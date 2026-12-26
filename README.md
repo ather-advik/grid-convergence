@@ -16,6 +16,4 @@ print(result["observed_order"], result["extrapolated_limit"])
 
 Run `python -m unittest -v test_grid_convergence.py` from the repository root.
 
-The estimate assumes a regular asymptotic error regime and a uniform refinement ratio. Oscillatory or non-asymptotic errors, mixed discretization effects, and uncertain input data can make extrapolation misleading. This is a numerical aid, not a substitute for a convergence study or an error bound.
-
-AI assistance contributed to parts of the implementation and documentation. Check the assumptions against the solver and data you are studying. See [LICENSE](LICENSE).
+The estimate assumes a regular asymptotic error regime and a uniform refinement ratio. Oscillatory or non-asymptotic errors, mixed discretization effects, and uncertain input data can make extrapolation misleading. This is a numerical aid, not a substitute for a convergence study or an error bound. Check the assumptions against the solver and data you are studying. See [LICENSE](LICENSE).
